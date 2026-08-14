@@ -1,3 +1,5 @@
+
+
 <div align="center"> 
 
 # Electron Vue Template
@@ -19,7 +21,7 @@ Click the green **Use this template** button on top of the repository, and clone
 
 **Or..**
 
-Clone this repository: `git clone git@github.com:Deluze/electron-vue-template.git`
+Clone this repository: `git clone https://github.com/deluze/electron-vue-template.git`
 
 
 ### Install dependencies ⏬
